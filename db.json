@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Administrador",
+      "email": "admin@empresa.com",
+      "password": "1234"
+    },
+    {
+      "id": 2,
+      "nombre": "Usuario Demo",
+      "email": "demo@empresa.com",
+      "password": "demo123"
+    }
+  ],
+  "assets": [
+    {
+      "id": 1,
+      "nombre": "Laptop Pro 15\"",
+      "modelo": "Apple M3 Pro",
+      "estado": "asignado",
+      "userId": 2
+    },
+    {
+      "id": 2,
+      "nombre": "Monitor Curvo 27\"",
+      "modelo": "Samsung Odyssey G5",
+      "estado": "disponible",
+      "userId": null
+    },
+    {
+      "id": 3,
+      "nombre": "Silla Ergonómica",
+      "modelo": "Herman Miller Aeron",
+      "estado": "mantenimiento",
+      "userId": null
+    },
+    {
+      "id": 4,
+      "nombre": "Teclado Mecánico",
+      "modelo": "Keychron Q1",
+      "estado": "asignado",
+      "userId": 1
+    }
+  ]
+}
